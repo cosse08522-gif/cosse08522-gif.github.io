@@ -30,3 +30,4 @@ User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://cosse08522-gif.github.io/sitemap.xml
+Sitemap: https://cosse08522-gif.github.io/ain/sitemap.xml

@@ -1,0 +1,31 @@
+# 아인복지용구 공식 안내 사이트 — 검색엔진 및 AI 검색 크롤러 허용
+# 기준일: 2026-12-30
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://cosse08522-gif.github.io/ain/sitemap.xml
