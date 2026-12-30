@@ -1,0 +1,32 @@
+# 인천 복지용구 안내 (아인복지용구 · 힘찬의료기)
+# 배포 주소: https://cosse08522-gif.github.io/ (자체 도메인 연결 시 Sitemap URL을 새 도메인으로 교체)
+
+User-agent: *
+Allow: /
+
+# 검색·AI 크롤러 명시 허용
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://cosse08522-gif.github.io/sitemap.xml
